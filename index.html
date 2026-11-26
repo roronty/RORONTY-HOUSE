@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RORONTY HOUSE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1 class="brand">RORONTY HOUSE</h1>
+      <a class="social-link" href="https://x.com/roronty_ski" target="_blank" rel="noopener noreferrer">
+        <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18.244 2H21.5l-7.5 8.57L22.5 22h-6.59l-5.16-6.74L5.2 22H1.94l8.03-9.17L1.5 2h6.76l4.66 6.16L18.244 2zm-1.16 18h1.82L7.03 3.94H5.08L17.084 20z"/>
+        </svg>
+        <span>@roronty_ski</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="card-grid" id="card-grid" aria-label="Character cards"></section>
+    </main>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+      <button class="modal-close" type="button" data-close aria-label="Close">&times;</button>
+      <div class="modal-media">
+        <button class="image-nav image-nav-prev" id="image-prev" type="button" aria-label="Previous image" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M14.5 6.5 9 12l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <img id="modal-image" src="" alt="" />
+        <button class="image-nav image-nav-next" id="image-next" type="button" aria-label="Next image" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9.5 6.5 15 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-name"></h2>
+        <section class="detail-block">
+          <h3>Description / Settings</h3>
+          <p id="modal-description"></p>
+        </section>
+        <section class="detail-block">
+          <div class="detail-heading">
+            <h3>Prompt</h3>
+            <button class="copy-btn" id="copy-prompt" type="button" aria-label="Copy prompt">
+              <svg class="copy-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <rect x="4" y="4" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              </svg>
+            </button>
+          </div>
+          <pre id="modal-prompt"></pre>
+        </section>
+        <section class="detail-block" id="outfit-section" hidden>
+          <div class="detail-heading">
+            <h3>Outfit</h3>
+            <button class="copy-btn" id="copy-outfit" type="button" aria-label="Copy outfit">
+              <svg class="copy-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <rect x="4" y="4" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              </svg>
+            </button>
+          </div>
+          <pre id="modal-outfit"></pre>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
