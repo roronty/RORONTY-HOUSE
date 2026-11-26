@@ -3,9 +3,9 @@ const characters = [
     id: "mira",
     name: "シタワヒメ",
     images: [
-      "https://picsum.photos/seed/mira-vale/480/640",
-      "https://picsum.photos/seed/mira-vale-2/480/640",
-      "https://picsum.photos/seed/mira-vale-3/480/640",
+      "images/001.png",
+      "images/002.png",
+      "images/003.png",
     ],
     description:
       "A quiet cartographer who maps forgotten coastlines.\nCalm, observant, and wryly humorous. Prefers lantern light and long walks after rain.",
